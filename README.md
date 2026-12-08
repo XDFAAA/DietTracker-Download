@@ -7,7 +7,7 @@
 ## Android 安卓手机安装（原生 `.apk`）
 
 1. 点击前往最新下载页：**[下载 DietTracker 最新版 Android APK](https://github.com/XDFAAA/DietTracker-Download/releases/latest)**
-2. 在页面底部 **Assets** 中点击 **`DietTracker-v1.0.0-android.apk`** 下载安装包。
+2. 在页面底部 **Assets** 中点击 **`DietTracker-v1.0.1-android.apk`** 下载安装包。
 3. 下载完成后点击打开安装（若系统提示「未知来源应用」，允许本次安装即可）。
 
 > 若不想安装 APK，也可直接用手机浏览器打开网页版添加至主屏幕。
