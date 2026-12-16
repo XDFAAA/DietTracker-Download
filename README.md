@@ -1,30 +1,65 @@
-# DietTracker 官方下载与安装引导
+# DietTracker · 极速核验减脂饮食记录
 
-> 本地优先（Local-First）极速饮食与宏量营养记录应用。免登录即可离线使用全部核心功能，支持可选云端多设备同步、端上离线营养表识别与完整 JSON/CSV 备份恢复。
-
----
-
-## Android 安卓手机安装（原生 `.apk`）
-
-1. 点击前往最新下载页：**[下载 DietTracker 最新版 Android APK](https://github.com/XDFAAA/DietTracker-Download/releases/latest)**
-2. 在页面底部 **Assets** 中点击 **`DietTracker-v1.0.1-android.apk`** 下载安装包。
-3. 下载完成后点击打开安装（若系统提示「未知来源应用」，允许本次安装即可）。
-
-> 若不想安装 APK，也可直接用手机浏览器打开网页版添加至主屏幕。
+> **免登录即用 · 零广告 · 零诱导裂变 · 端侧离线 OCR 永久免费 · 支持自带 API Key（BYOK）无限 AI 识餐**  
+> 一款专为对**录入速度**与**热量/宏量准确度**有高要求的减脂/增肌人群打造的高颜值轻量工具。
 
 ---
 
-## iPhone / iOS 安装（PWA 主屏幕应用，免 App Store）
+## 为什么选择 DietTracker？
 
-1. 使用 iPhone 自带 **Safari** 浏览器打开：**https://diettracker-bkx.pages.dev**
+| 你是否受够了这些痛点？ | DietTracker 的解法 |
+| :--- | :--- |
+| 搜个中餐家常菜/奶茶，不同 App 热量差一倍，不知道信谁 | **1,600+ 国标《中国食物成分表》+ 连锁餐饮茶饮（霸王茶姬/瑞幸/麦当劳等）+ USDA 词库**，每条明确标注「**国标核验 / 品牌公示 / USDA**」来源徽章 |
+| 拍包装营养表、识别菜品，每天免费几次就弹出高价会员拦截 | **端上离线扫营养成分表永久免费不限次**（支持国标 GB 28050 与欧美 Nutrition Facts）；AI 拍餐盘除每月赠送免费云端次数外，更开放 **BYOK 自带 API Key 端侧直连无限次使用** |
+| 外卖/中餐重油、自己做一锅菜不知怎么算，生熟重量混乱 | 内置**中式三档挂油倍率器**（清淡 / 快炒 / 重油外卖）与**自制菜谱熟重/等份精算**，一锅做完分餐记入不失真 |
+| 吃咸了或生理期体重涨了 1 斤就崩溃焦虑 | **EMA 趋势体重去噪 + 动态自适应 TDEE 真实消耗评估 + 高钠/女性生理期水肿温和归因**，帮你看清真正稳步下降的脂肪趋势 |
+| 担心平台跑路或被锁死数据 | **免登录全功能可用**，所有记录**永久免费无门槛导出 JSON / CSV** 并支持一键备份恢复；可选开启多端加密云同步与符合隐私规范的一键彻底销户 |
+
+---
+
+## 核心亮点一览
+
+- **3 秒极速记一餐**：
+  - **连续扫码 + 内嵌去皮/折半数字小键盘**：首键直接覆写克数，支持连碗去皮（`-`）与折半（`÷2`），告别系统键盘频繁弹出。
+  - **一句话多食物批量录入**：直接输入「`两个鸡蛋、一杯牛奶、半根香蕉`」自动拆解匹配并一键入账。
+  - **列表直比热量**：全站等宽数字（`tabular-nums`）纵向对齐每份/每 100g 热量与蛋白质/碳水/脂肪，一点 `+` 秒记，底部 3 秒支持微调或撤销。
+- **真正免费好用的 AI 与离线 OCR**：
+  - **离线扫营养表不限次**：无需联网即可识别包装背面成分表，自动屏蔽 `NRV%` 干扰，一键切换每 100g / 每份。
+  - **自带 Key（BYOK）无限 AI 识餐**：支持直连 Google Gemini、DeepSeek、通义千问 VL、OpenAI 等任意兼容接口；API Key 通过系统硬件加密（Android Keystore / iOS Keychain）仅存本机，**零服务器中转、不入云端、不收费**。
+- **克制且高效的减脂生态**：
+  - 可自由开关的 **16:8 轻断食生理阶段环** 与 **三档杯量饮水胶囊**（不需要可一键隐藏）。
+  - 一键生成极简 Apple 风格 **3:4 三餐打卡图**（默认隐藏精确体重与底线）与可随时撤销的 **搭子只读围观链接**。
+  - 苹果质感液态玻璃导航与沉浸式交互趋势图表（支持单击与横滑游标精确读数）。
+
+---
+
+## 立即下载与安装
+
+### Android 安卓手机（推荐安装原生 `.apk`）
+原生版包含**离线 ML Kit 营养表 OCR、硬件级密钥安全存储、系统震动反馈与系统原生分享**：
+
+1. **直接下载最新版 APK（`v1.0.5` 双 ARM 瘦身稳定版，约 42 MB）**：  
+   👉 **[点击下载 DietTracker-v1.0.5-android.apk](https://github.com/XDFAAA/DietTracker-Download/releases/download/v1.0.5/DietTracker-v1.0.5-android.apk)**  
+   （或前往 **[GitHub Releases 最新版页面](https://github.com/XDFAAA/DietTracker-Download/releases/latest)** 查看全部版本）
+2. 下载完成后点击安装（如系统提示「未知来源应用」，允许本次安装即可）。
+
+---
+
+### iPhone / iPad（免 App Store · PWA 全屏版）
+无需 Apple ID 换区或 TestFlight，Safari 添加到桌面即可**无边框全屏 + 离线可用**：
+
+1. 使用 iPhone 自带 **Safari** 浏览器打开：**[https://diettracker-bkx.pages.dev](https://diettracker-bkx.pages.dev)**
 2. 点击底部工具栏中间的 **「分享」** 图标（方框带向上箭头）。
-3. 向下滑动并点击 **「添加到主屏幕」**，即可像原生 App 一样无边框全屏使用。
+3. 向下滑动点击 **「添加到主屏幕」**，即可从桌面像原生 App 一样启动使用。
+
+> *提示：Android 手机若暂不想安装 `.apk`，同样可用 Chrome / Edge 打开上述网址并「添加到主屏幕」。*
 
 ---
 
-## 隐私政策与账号支持
+## 隐私与数据安全说明
 
-- **隐私政策（中 / 英 / 日）**：https://diettracker-bkx.pages.dev/privacy.html
-- **技术支持与账号注销指引**：https://diettracker-bkx.pages.dev/support.html
+- **离线优先（Local-First）**：不登录账号即可在本地 SQLite 完整使用所有记餐、词库检索、离线 OCR、趋势图表与数据导出功能。
+- **隐私政策（中 / 英 / 日）**：[https://diettracker-bkx.pages.dev/privacy.html](https://diettracker-bkx.pages.dev/privacy.html)
+- **技术支持与账号注销指引**：[https://diettracker-bkx.pages.dev/support.html](https://diettracker-bkx.pages.dev/support.html)
 
-> 本仓库仅用于公开分发安装包与安装说明，不包含应用源代码。
+> 本仓库仅用于公开分发 DietTracker 安装包与用户安装引导，不包含应用源代码。
